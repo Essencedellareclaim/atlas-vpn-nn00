@@ -1,4 +1,4 @@
-
+Enhance your Atlas VPN experience with vip Atlas VPN Extension | IKEv2-support + static-IP, the #1 extension. Includes IKEv2-support and static-IP for a safer and more private
 
 
 
